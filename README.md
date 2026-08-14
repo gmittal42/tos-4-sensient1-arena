@@ -40,7 +40,10 @@ Edit the `.html` page **and** its matching `.md` file so the two stay in sync, b
 
 - Governing law is set to **California, United States** (Terms §14.2). Change it if you want a
   different jurisdiction.
-- The authorization and notice address in both documents is **gaurav.mittal@gmail.com**. Under the
-  Terms, written consent is only valid coming from that address, so keep it current.
+- The authorization and notice address in both documents is **sensient1.arena@gmail.com**. Under the
+  Terms, written consent is only valid coming from that address, so keep it current and monitored.
+- The Operator is deliberately unnamed. Terms §15 and Privacy §10 state that the Operator's legal
+  identity is disclosed on written request where law requires it — keep that promise, and name an
+  entity here if the App is ever offered beyond a private research group.
 - These documents were drafted for a private, invitation-only research deployment; they are not legal
   advice. Have a lawyer review them if the App's exposure grows beyond that.

@@ -4,7 +4,7 @@
 **Last updated:** August 14, 2026
 
 Sensient1 Arena (the **"App"**) is a Discord application operated as part of the AI Aletheia
-project (the **"Project"**) by Gaurav Mittal (the **"Operator"**). These Terms of Service (the
+project (the **"Project"**) by its operator (the **"Operator"**). These Terms of Service (the
 **"Terms"**) govern all access to and use of the App, of any Discord server, guild, or channel in
 which the App is authorized to operate (each, the **"Server"**), and of any output, interface, or
 data made available through either (collectively, the **"Service"**).
@@ -241,7 +241,11 @@ Service.
 
 All Authorization requests, revocation notices, data requests, and legal notices:
 
-**gaurav.mittal@gmail.com**
+**sensient1.arena@gmail.com**
 
 Written consent under these Terms is valid only when it originates from that address or from another
 channel the Operator has confirmed in writing from that address.
+
+The Operator's legal identity is not published here. It will be disclosed on written request to the
+address above where required by applicable law or reasonably necessary to give effect to these
+Terms.

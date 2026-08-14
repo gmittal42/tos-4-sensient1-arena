@@ -3,10 +3,10 @@
 **Effective date:** August 14, 2026
 **Last updated:** August 14, 2026
 
-This Privacy Policy explains how Gaurav Mittal (the **"Operator"**) collects, uses, and retains
-information in connection with **Sensient1 Arena** (the **"App"**), a Discord application operated as
-part of the AI Aletheia project, and any Discord server in which the App is authorized to operate
-(the **"Server"**). It forms part of, and uses the defined terms of, the
+This Privacy Policy explains how the operator of the App (the **"Operator"**) collects, uses, and
+retains information in connection with **Sensient1 Arena** (the **"App"**), a Discord application
+operated as part of the AI Aletheia project, and any Discord server in which the App is authorized
+to operate (the **"Server"**). It forms part of, and uses the defined terms of, the
 [Terms of Service](./TERMS.md).
 
 > The App is closed and private. It is intended solely for Authorized Users who have received
@@ -115,4 +115,8 @@ posting, and material changes will be reflected in the "Last updated" date above
 
 Privacy questions, data access requests, and deletion requests:
 
-**gaurav.mittal@gmail.com**
+**sensient1.arena@gmail.com**
+
+The Operator is the controller of the personal data described in this Policy. The Operator's legal
+identity is not published on this page; it will be disclosed on written request to the address above
+where required by applicable data protection law.
